@@ -1,0 +1,19 @@
+Verdict lines copied from the run logs of 072_hardware_positive.py (private repository, results/):
+
+072_hardware_log_20261130T133920Z.txt
+[00:47:16]   bit order big: Bloch rmse against exact 0.338 on 70 samples
+[00:47:16] bit order used (lower error): little; Bloch rmse 0.122 (zero predictor 0.263)
+[00:47:43]     classical best                     AUC 0.587 +- 0.028  (RBF gamma 10/8)
+[00:47:43]   VERDICT hardware: PASS (AUC 0.814 vs best classical 0.587; shuffled 0.492; kernel Spearman 0.895)
+
+072_hardware_log_20261202T035802Z.txt
+[15:00:48]   bit order big: Bloch rmse against exact 0.37 on 66 samples
+[15:00:48] bit order used (lower error): little; Bloch rmse 0.099 (zero predictor 0.263)
+[15:01:19]     classical best                     AUC 0.610 +- 0.040  (RBF gamma 10/8)
+[15:01:19]   VERDICT hardware: PASS (AUC 0.844 vs best classical 0.610; shuffled 0.511; kernel Spearman 0.947)
+
+072_hardware_log_20261202T053944Z.txt
+[16:39:52]   bit order big: Bloch rmse against exact 0.339 on 66 samples
+[16:39:52] bit order used (lower error): little; Bloch rmse 0.123 (zero predictor 0.266)
+[16:40:16]     classical best                     AUC 0.610 +- 0.040  (RBF gamma 10/8)
+[16:40:16]   VERDICT hardware: PASS (AUC 0.835 vs best classical 0.610; shuffled 0.477; kernel Spearman 0.893)

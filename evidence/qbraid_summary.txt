@@ -1,0 +1,27 @@
+qBraid job evidence, built by 079_evidence_index.py 1.0.0 from the append-only job logs in results/
+unique qBraid job IDs: 363
+
+By route (jobs, completed, failed, credits charged by qBraid, first and last submission UTC):
+  aws:ionq:qpu:forte-1         jobs    3  completed    3  failed  0  credits    2490.0  2026-11-26T12:03:02Z to 2026-11-26T12:03:08Z
+  aws:iqm:qpu:garnet           jobs  250  completed  247  failed  3  credits   12702.5  2026-11-26T10:53:54Z to 2026-11-30T13:44:02Z
+  qbraid:qbraid:sim:qir-sv     jobs  110  completed  110  failed  0  credits       0.0  2026-11-26T10:36:38Z to 2026-12-02T03:49:21Z
+
+By probe and route (jobs):
+  P0   qbraid:qbraid:sim:qir-sv       10
+  P1   aws:iqm:qpu:garnet              1
+  P2   aws:iqm:qpu:garnet             14
+  P3   aws:iqm:qpu:garnet             62
+  P4   aws:ionq:qpu:forte-1            3
+  P5   aws:iqm:qpu:garnet             30
+  P6   aws:iqm:qpu:garnet             29
+  P7   aws:iqm:qpu:garnet            114
+  P7   qbraid:qbraid:sim:qir-sv      100
+
+Submission attempts refused by the service (not jobs, no job ID):
+  aws:ionq:qpu:forte-1         033_hardware_jobs.jsonl      1
+  qbraid:qbraid:sim:qir-sv     072_sim_jobs.jsonl           1
+
+Total credits charged across all jobs in the logs: 15192.5
+Free simulator route: 0 credits. Hardware routes: aws:iqm:qpu:garnet (IQM Garnet), aws:ionq:qpu:forte-1 (IonQ Forte-1).
+
+Result files in results/: 71 csv files with 317249 data rows in total (see evidence/results_inventory.csv); these come from local runs, not qBraid jobs.
