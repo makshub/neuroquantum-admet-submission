@@ -24,4 +24,4 @@ Submission attempts refused by the service (not jobs, no job ID):
 Total credits charged across all jobs in the logs: 15192.5
 Free simulator route: 0 credits. Hardware routes: aws:iqm:qpu:garnet (IQM Garnet), aws:ionq:qpu:forte-1 (IonQ Forte-1).
 
-Result files in results/: 71 csv files with 317249 data rows in total (see evidence/results_inventory.csv); these come from local runs, not qBraid jobs.
+Result files in results/: 169 csv files with 438147 data rows in total (see evidence/results_inventory.csv); these come from local runs, not qBraid jobs.
