@@ -45,7 +45,7 @@ QCAL runs after QBDR and has three steps.
 
 **Step 2, measure confidence: are the results correct, and does the model know how sure it is?** After one probability step fitted on validation data only, we score each model with ECE (stated confidence against how often it is right), Brier score and log loss. With built signal at alpha 0.5 the quantum arm beats the best classical arm on the Brier score in 20 of 20 cells and on log loss in 19 of 20, but wins ECE in 0 of 20. A model can win on accuracy and still be no better at knowing when it is wrong. That is the gap step 2 exists to catch. At alpha 0.3 the Brier wins fall to 9 of 20, and on real labels there are 0 wins in 80 cells.
 
-**Step 3, adjust and improve:** the main part of the framework and the next stage of our roadmap. Adjustments use data that steps 1 and 2 did not use, never the final test set.
+**Step 3, adjust and improve (built, first results):** adjustments are fitted on one half of the held-out rows of each unit and every number is measured on the other half; the official test sets are never used. We compared a Platt step on validation data, a Platt step on the adjustment half, one temperature, isotonic regression, a blend with the best classical arm, and one adjuster picked by cross-fitting; the rule and six predictions were written before the run. At share 0.5 the Brier wins stay (9 and 8 of 10 cells in two seed sets) but the calibration gap to the best classical arm is not closed: the ECE gap ranges from +0.018 (isotonic) to +0.075 (temperature) against our 0.02 line, isotonic closes 4 of 10 cells in each seed set and the adjuster picked by the rule closes 1 and 0. No cell closes on real labels (0 of 20) or on shuffled labels (0 of 20). So far step 3 does not repair the gap, which tells us the gap is not simply a fitting problem of these adjusters. Of the six predictions, three were met (P3, P5, P6) and three missed (P1, P2, P4); the misses are all on calibration.
 
 #### Why QCAL matters for drug discovery
 
@@ -54,7 +54,7 @@ QCAL runs after QBDR and has three steps.
 3. **"Quantum" has to be shown, not stated.** Huang et al. (2021) show that whether a quantum kernel can help depends on the data, and recommend comparing against a suite of optimised classical models. QCAL step 1 turns that advice into four tests with numbers, so a lab learns per endpoint whether a quantum kernel adds anything before any quantum budget is spent.
 4. **It makes a negative result useful.** On real TDC ADMET labels (Huang et al. 2021, Therapeutics Data Commons) tests b and c say "not yet", and the detection curve says how much quantum-readable signal would be needed to see a win (share 0.4).
 
-Limits we state: the unentangled twin is the generating circuit without entanglement, not an ablation of the circuit the search chose. The 5% false-alarm and 80% power conventions are ours and are not yet sourced. Step 3 is not built yet.
+Limits we state: the unentangled twin is the generating circuit without entanglement, not an ablation of the circuit the search chose. The 5% false-alarm and 80% power conventions are ours and are not yet sourced. Step 3 uses held-out rows that steps 1 and 2 scored but did not fit, so it is not a sealed test, and its reference is the lowest ECE among 9 classical arms, which is biased low.
 
 ## References (certified by both team members; DOI links in the list)
 
